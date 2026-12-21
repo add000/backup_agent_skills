@@ -6,9 +6,10 @@
   "tools": {
     "antigravity": true,
     "claude_code": true,
-    "gemini_cli": true,
+    "gemini_cli": false,
     "github_copilot": true,
     "opencode": true,
+    "qoder": true,
     "qwen_code": true
   }
 }
