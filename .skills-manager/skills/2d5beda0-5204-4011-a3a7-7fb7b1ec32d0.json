@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d5beda0-5204-4011-a3a7-7fb7b1ec32d0",
+  "path": "prisma-database-setup",
+  "path_key": "prisma-database-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-database-setup",
+    "subpath": "prisma-database-setup",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "546e54ae-6dda-45ad-b900-12e32e89e397",
+  "path": "design",
+  "path_key": "design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/design",
+    "subpath": null,
+    "branch": null
+  }
+}

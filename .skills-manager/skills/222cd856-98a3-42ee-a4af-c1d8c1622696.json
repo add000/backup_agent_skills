@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "222cd856-98a3-42ee-a4af-c1d8c1622696",
+  "path": "ai-research-reproduction",
+  "path_key": "ai-research-reproduction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/ai-research-reproduction",
+    "subpath": "skills/ai-research-reproduction",
+    "branch": null
+  }
+}

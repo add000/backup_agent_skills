@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a576fc98-b013-47a9-acc8-c13531a86db2",
+  "path": "prisma-upgrade-v7",
+  "path_key": "prisma-upgrade-v7",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-upgrade-v7",
+    "subpath": "prisma-upgrade-v7",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10868a35-4602-42a4-97d5-b14c524ff7f6",
+  "path": "css",
+  "path_key": "css",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/css",
+    "subpath": null,
+    "branch": null
+  }
+}

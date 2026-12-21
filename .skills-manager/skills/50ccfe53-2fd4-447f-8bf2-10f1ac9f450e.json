@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50ccfe53-2fd4-447f-8bf2-10f1ac9f450e",
+  "path": "caveman",
+  "path_key": "caveman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/caveman",
+    "subpath": "skills/caveman",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4127e185-8d73-47f9-b3f7-283095d82003",
+  "path": "scaffold-exercises",
+  "path_key": "scaffold-exercises",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/scaffold-exercises",
+    "subpath": "skills/misc/scaffold-exercises",
+    "branch": null
+  }
+}

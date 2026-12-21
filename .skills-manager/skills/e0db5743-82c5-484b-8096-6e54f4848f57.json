@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0db5743-82c5-484b-8096-6e54f4848f57",
+  "path": "tailwind-shadcn-design-system",
+  "path_key": "tailwind-shadcn-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/tailwind-shadcn-design-system",
+    "subpath": null,
+    "branch": null
+  }
+}

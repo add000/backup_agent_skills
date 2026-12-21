@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f0579a9-ffb1-42ae-a7d1-ae18000acbfd",
+  "path": "remotion-spring-animations",
+  "path_key": "remotion-spring-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/remotion-motion-pro.surge.sh/remotion-spring-animations",
+    "subpath": null,
+    "branch": null
+  }
+}

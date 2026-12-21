@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15bb51e5-1003-4322-8d9e-94810f814476",
+  "path": "xlsx",
+  "path_key": "xlsx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/xlsx",
+    "subpath": "skills/xlsx",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52c37c45-9359-448f-8553-c35766d46466",
+  "path": "minimal-run-and-audit",
+  "path_key": "minimal-run-and-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/minimal-run-and-audit",
+    "subpath": "skills/minimal-run-and-audit",
+    "branch": null
+  }
+}

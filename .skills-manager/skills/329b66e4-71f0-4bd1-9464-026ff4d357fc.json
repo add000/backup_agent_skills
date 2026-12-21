@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "329b66e4-71f0-4bd1-9464-026ff4d357fc",
+  "path": "ui",
+  "path_key": "ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/ui",
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "06fd629d-0209-4f24-9524-fc7c8cb57016",
+  "name": "design-mobile-apps-2",
+  "path": "design-mobile-apps-2",
+  "path_key": "design-mobile-apps-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/design-mobile-apps",
+    "subpath": null,
+    "branch": null
+  }
+}

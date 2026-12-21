@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3704fd39-ef93-4e81-83aa-80eea28b978d",
+  "path": "analyze-project",
+  "path_key": "analyze-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/analyze-project",
+    "subpath": "skills/analyze-project",
+    "branch": null
+  }
+}

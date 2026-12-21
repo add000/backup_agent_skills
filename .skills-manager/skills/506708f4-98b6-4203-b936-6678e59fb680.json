@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "506708f4-98b6-4203-b936-6678e59fb680",
+  "path": "prisma-mongodb-upgrade",
+  "path_key": "prisma-mongodb-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-mongodb-upgrade",
+    "subpath": "prisma-mongodb-upgrade",
+    "branch": null
+  }
+}

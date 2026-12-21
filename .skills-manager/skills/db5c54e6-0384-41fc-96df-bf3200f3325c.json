@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db5c54e6-0384-41fc-96df-bf3200f3325c",
+  "path": "prisma-orm-setup",
+  "path_key": "prisma-orm-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-orm-setup",
+    "subpath": "prisma-orm-setup",
+    "branch": null
+  }
+}

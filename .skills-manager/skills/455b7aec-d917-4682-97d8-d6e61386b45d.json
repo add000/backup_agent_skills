@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "455b7aec-d917-4682-97d8-d6e61386b45d",
+  "path": "paper-context-resolver",
+  "path_key": "paper-context-resolver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/paper-context-resolver",
+    "subpath": "skills/paper-context-resolver",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98d74e76-5794-432b-a85c-57333987b096",
+  "path": "anti-ui-slop",
+  "path_key": "anti-ui-slop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/anti-ui-slop",
+    "subpath": null,
+    "branch": null
+  }
+}

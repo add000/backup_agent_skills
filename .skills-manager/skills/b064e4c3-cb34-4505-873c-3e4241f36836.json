@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b064e4c3-cb34-4505-873c-3e4241f36836",
+  "path": "explore-run",
+  "path_key": "explore-run",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/explore-run",
+    "subpath": "skills/explore-run",
+    "branch": null
+  }
+}

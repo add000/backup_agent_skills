@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a9ef198-2d67-42b5-97ff-61c2bd491fa2",
+  "path": "animate",
+  "path_key": "animate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "emilkowalski/skills/animate",
+    "subpath": "skills/animate",
+    "branch": null
+  }
+}

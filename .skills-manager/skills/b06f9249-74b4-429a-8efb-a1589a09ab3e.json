@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b06f9249-74b4-429a-8efb-a1589a09ab3e",
+  "path": "remotion",
+  "path_key": "remotion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/remotion-motion-pro.surge.sh/remotion",
+    "subpath": null,
+    "branch": null
+  }
+}

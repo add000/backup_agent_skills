@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f42af78-d6c3-4f0b-beef-23a5e8142e92",
+  "path": "animation-performance",
+  "path_key": "animation-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "emilkowalski/skills/animation-performance",
+    "subpath": "skills/animation-performance",
+    "branch": null
+  }
+}

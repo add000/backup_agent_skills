@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f81f5428-773b-4534-bb05-e87c005ddb59",
+  "path": "safe-debug",
+  "path_key": "safe-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/safe-debug",
+    "subpath": "skills/safe-debug",
+    "branch": null
+  }
+}

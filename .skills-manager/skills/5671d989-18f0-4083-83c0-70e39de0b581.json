@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5671d989-18f0-4083-83c0-70e39de0b581",
+  "path": "prisma-postgres-setup",
+  "path_key": "prisma-postgres-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-postgres-setup",
+    "subpath": "prisma-postgres-setup",
+    "branch": null
+  }
+}

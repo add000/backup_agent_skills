@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e429cb0-b2f5-4430-9644-2b264b63c516",
+  "path": "radix-ui-primitives",
+  "path_key": "radix-ui-primitives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/radix-ui-primitives",
+    "subpath": null,
+    "branch": null
+  }
+}

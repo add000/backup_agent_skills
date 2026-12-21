@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b181f6d-877b-45fa-bff0-d3e0d661172b",
+  "path": "prisma-compute",
+  "path_key": "prisma-compute",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-compute",
+    "subpath": "prisma-compute",
+    "branch": null
+  }
+}

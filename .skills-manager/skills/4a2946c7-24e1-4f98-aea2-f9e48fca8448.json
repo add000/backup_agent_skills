@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a2946c7-24e1-4f98-aea2-f9e48fca8448",
+  "path": "solidity-security",
+  "path_key": "solidity-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/solidity-foundry-kit.surge.sh/solidity-security",
+    "subpath": null,
+    "branch": null
+  }
+}

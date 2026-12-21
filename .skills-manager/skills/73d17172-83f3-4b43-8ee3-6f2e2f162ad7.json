@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73d17172-83f3-4b43-8ee3-6f2e2f162ad7",
+  "path": "docx",
+  "path_key": "docx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/docx",
+    "subpath": "skills/docx",
+    "branch": null
+  }
+}

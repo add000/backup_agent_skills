@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac12bbff-2e65-4c1c-8612-cd135ddd229c",
+  "path": "prisma-client-api",
+  "path_key": "prisma-client-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-client-api",
+    "subpath": "prisma-client-api",
+    "branch": null
+  }
+}

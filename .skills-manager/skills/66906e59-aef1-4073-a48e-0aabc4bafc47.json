@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66906e59-aef1-4073-a48e-0aabc4bafc47",
+  "path": "security-audit",
+  "path_key": "security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/security-owasp-kit.surge.sh/security-audit",
+    "subpath": null,
+    "branch": null
+  }
+}

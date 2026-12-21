@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eae305c6-1ce3-4afe-a067-98bda9283ae2",
+  "path": "pptx",
+  "path_key": "pptx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/pptx",
+    "subpath": "skills/pptx",
+    "branch": null
+  }
+}

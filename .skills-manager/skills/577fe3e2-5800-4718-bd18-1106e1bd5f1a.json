@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "577fe3e2-5800-4718-bd18-1106e1bd5f1a",
+  "path": "ai-research-explore",
+  "path_key": "ai-research-explore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/ai-research-explore",
+    "subpath": "skills/ai-research-explore",
+    "branch": null
+  }
+}

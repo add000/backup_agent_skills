@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7db363f2-a531-4b3d-8f03-582059f3ee11",
+  "path": "comfyui-video-workflow",
+  "path_key": "comfyui-video-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/ai-video-gen-kit.surge.sh/comfyui-video-workflow",
+    "subpath": null,
+    "branch": null
+  }
+}

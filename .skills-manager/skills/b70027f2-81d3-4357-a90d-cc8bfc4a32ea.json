@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b70027f2-81d3-4357-a90d-cc8bfc4a32ea",
+  "path": "supabase",
+  "path_key": "supabase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "supabase/agent-skills/supabase",
+    "subpath": "skills/supabase",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0ebc6b9-0b62-456f-b2d5-c49c54eb67e0",
+  "path": "remotion-studio",
+  "path_key": "remotion-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/remotion-motion-pro.surge.sh/remotion-studio",
+    "subpath": null,
+    "branch": null
+  }
+}

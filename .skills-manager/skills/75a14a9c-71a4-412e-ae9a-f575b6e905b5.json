@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75a14a9c-71a4-412e-ae9a-f575b6e905b5",
+  "path": "ffmpeg-subtitle-burn",
+  "path_key": "ffmpeg-subtitle-burn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/ai-video-gen-kit.surge.sh/ffmpeg-subtitle-burn",
+    "subpath": null,
+    "branch": null
+  }
+}

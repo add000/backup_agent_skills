@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a8c6d1c-a486-4b45-a74d-9152b0e566f5",
+  "path": "caveman-commit",
+  "path_key": "caveman-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/caveman-commit",
+    "subpath": "skills/caveman-commit",
+    "branch": null
+  }
+}

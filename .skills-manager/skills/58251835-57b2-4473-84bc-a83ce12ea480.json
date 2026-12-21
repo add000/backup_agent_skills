@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58251835-57b2-4473-84bc-a83ce12ea480",
+  "path": "caveman-optimize",
+  "path_key": "caveman-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/caveman-optimize",
+    "subpath": "skills/caveman-optimize",
+    "branch": null
+  }
+}

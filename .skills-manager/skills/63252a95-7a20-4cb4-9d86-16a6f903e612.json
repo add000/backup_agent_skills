@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63252a95-7a20-4cb4-9d86-16a6f903e612",
+  "path": "run-train",
+  "path_key": "run-train",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "lllllllama/rigorpilot-skills/run-train",
+    "subpath": "skills/run-train",
+    "branch": null
+  }
+}

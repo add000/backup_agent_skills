@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4118084b-638d-4715-ab02-c3bb7df5cb59",
+  "path": "claude-code-workflow",
+  "path_key": "claude-code-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/cursor-rules-hub.surge.sh/claude-code-workflow",
+    "subpath": null,
+    "branch": null
+  }
+}

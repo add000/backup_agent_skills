@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d278a5a-a3c2-43d4-90a6-a62ff33861c0",
+  "path": "vercel-react-native-skills",
+  "path_key": "vercel-react-native-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "vercel-labs/agent-skills/vercel-react-native-skills",
+    "subpath": "skills/react-native-skills",
+    "branch": null
+  }
+}

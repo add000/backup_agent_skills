@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a5fba1a-f2eb-47c8-a942-58f8276c162c",
+  "path": "caveman-compress",
+  "path_key": "caveman-compress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/caveman-compress",
+    "subpath": "skills/caveman-compress",
+    "branch": null
+  }
+}

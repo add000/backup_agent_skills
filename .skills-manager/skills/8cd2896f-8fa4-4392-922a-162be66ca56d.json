@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cd2896f-8fa4-4392-922a-162be66ca56d",
+  "path": "prisma-driver-adapter-implementation",
+  "path_key": "prisma-driver-adapter-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "prisma/skills/prisma-driver-adapter-implementation",
+    "subpath": "prisma-driver-adapter-implementation",
+    "branch": null
+  }
+}

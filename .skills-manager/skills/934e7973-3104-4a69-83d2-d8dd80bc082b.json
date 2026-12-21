@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "934e7973-3104-4a69-83d2-d8dd80bc082b",
+  "path": "firebase-security-rules-auditor",
+  "path_key": "firebase-security-rules-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "firebase/agent-skills/firebase-security-rules-auditor",
+    "subpath": "skills/firebase-security-rules-auditor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd0caa96-14c0-4cdb-a7e3-218c902ae084",
+  "path": "agent-tools",
+  "path_key": "agent-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "101-skills/superpowers/agent-tools",
+    "subpath": "tools/agent-tools",
+    "branch": null
+  }
+}

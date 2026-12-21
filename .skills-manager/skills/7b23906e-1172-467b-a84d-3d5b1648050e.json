@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b23906e-1172-467b-a84d-3d5b1648050e",
+  "path": "cavecrew",
+  "path_key": "cavecrew",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/cavecrew",
+    "subpath": "skills/cavecrew",
+    "branch": null
+  }
+}

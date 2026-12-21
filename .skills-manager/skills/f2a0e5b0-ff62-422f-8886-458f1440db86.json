@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2a0e5b0-ff62-422f-8886-458f1440db86",
+  "path": "higgsfield-generate",
+  "path_key": "higgsfield-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "higgsfield-ai/skills/higgsfield-generate",
+    "subpath": "higgsfield-generate",
+    "branch": null
+  }
+}

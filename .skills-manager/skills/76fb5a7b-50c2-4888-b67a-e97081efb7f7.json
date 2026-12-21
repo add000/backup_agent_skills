@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76fb5a7b-50c2-4888-b67a-e97081efb7f7",
+  "path": "tailwind-v4-theme",
+  "path_key": "tailwind-v4-theme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/shadcn-tokens-ui.surge.sh/tailwind-v4-theme",
+    "subpath": null,
+    "branch": null
+  }
+}

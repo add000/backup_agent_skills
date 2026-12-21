@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88af8858-51d8-40ca-8117-eb162216cbeb",
+  "path": "threejs-animation",
+  "path_key": "threejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/threejs-webgl-pro.surge.sh/threejs-animation",
+    "subpath": null,
+    "branch": null
+  }
+}

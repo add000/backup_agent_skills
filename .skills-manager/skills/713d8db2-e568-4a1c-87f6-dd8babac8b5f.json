@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "713d8db2-e568-4a1c-87f6-dd8babac8b5f",
+  "path": "caveman-review",
+  "path_key": "caveman-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "juliusbrussee/caveman/caveman-review",
+    "subpath": "skills/caveman-review",
+    "branch": null
+  }
+}
