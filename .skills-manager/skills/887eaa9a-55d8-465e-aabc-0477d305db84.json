@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "887eaa9a-55d8-465e-aabc-0477d305db84",
+  "path": "triage",
+  "path_key": "triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/triage",
+    "subpath": "skills/engineering/triage",
+    "branch": null
+  }
+}

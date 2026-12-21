@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51c038bc-2b27-4881-838e-4c07d4c4d82d",
+  "path": "grill-with-docs",
+  "path_key": "grill-with-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/grill-with-docs",
+    "subpath": "skills/engineering/grill-with-docs",
+    "branch": null
+  }
+}

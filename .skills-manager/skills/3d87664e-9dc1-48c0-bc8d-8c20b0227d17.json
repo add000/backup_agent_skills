@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d87664e-9dc1-48c0-bc8d-8c20b0227d17",
+  "path": "code-review",
+  "path_key": "code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/code-review",
+    "subpath": "skills/engineering/code-review",
+    "branch": null
+  }
+}

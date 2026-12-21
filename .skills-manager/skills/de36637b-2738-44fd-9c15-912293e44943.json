@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de36637b-2738-44fd-9c15-912293e44943",
+  "path": "prototype",
+  "path_key": "prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/prototype",
+    "subpath": "skills/engineering/prototype",
+    "branch": null
+  }
+}
