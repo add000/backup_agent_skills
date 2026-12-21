@@ -3,5 +3,10 @@
   "scenario_id": "20b9ecf5-f659-462d-a936-6072a7496d18",
   "skill_id": "bbb898c2-bc91-4d0e-a7d2-fea7835ac529",
   "sort_order": 27,
-  "tools": {}
+  "tools": {
+    "claude_code": true,
+    "github_copilot": true,
+    "opencode": true,
+    "qwen_code": true
+  }
 }
